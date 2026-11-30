@@ -22,9 +22,12 @@
 
 # 👨‍💻 Sobre mí
 
-### ¡Hola! Soy Pablo Muñoz.
+### ¡Hola!
 
 Estoy iniciando en el mundo de la informática.
+Estudiando ASIR.
+Videojuegos.
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Pablo+Mu%C3%B1oz;Inform%C3%A1tica;GitHub"/>
 
