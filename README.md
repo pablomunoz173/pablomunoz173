@@ -1,63 +1,106 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy Pablo Muñoz
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Pablo%20Mu%C3%B1oz&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20digital%20world&descAlignY=55&descSize=18" width="100%"/>
 
-### 💻 Explorando el mundo de la informática, una línea de código a la vez.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Pablo+Mu%C3%B1oz;Future+Developer;Aprendiendo+algo+nuevo+cada+d%C3%ADa;Welcome+to+my+GitHub!" />
 
-🚀 Aprendiendo | 🧠 Experimentando | 🛠️ Construyendo mi camino
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=VISITAS+AL+PERFIL&color=blueviolet&style=for-the-badge" />
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mí
+## 👨‍💻 ¿Quién soy?
 
-¡Bienvenido a mi perfil!
+¡Bienvenido a mi pequeño rincón de Internet!
 
-Soy **Pablo Muñoz** y actualmente estoy dando mis primeros pasos en el mundo de la informática. Me considero una persona curiosa, con ganas de aprender cosas nuevas y descubrir todo lo que se puede llegar a crear con la tecnología.
+Soy **Pablo Muñoz** y estoy comenzando mi aventura en el mundo de la informática.
 
-No soy un experto, estoy aquí para aprender, practicar, equivocarme y mejorar poco a poco. Este perfil será el reflejo de mi evolución en este mundo.
+Me gusta aprender, experimentar con nuevas tecnologías y descubrir cómo funciona todo lo que hay detrás de una pantalla.
 
-- 🌱 Actualmente estoy aprendiendo programación y desarrollo web.
-- 💻 Explorando diferentes herramientas y tecnologías.
-- 🐧 Familiarizándome con Linux y Debian.
-- 🎯 Mi objetivo es seguir creciendo y desarrollar mis propios proyectos.
+Actualmente estoy construyendo mis conocimientos desde cero y utilizando GitHub para guardar mis prácticas, proyectos y todo lo que voy aprendiendo.
 
-## 🛠️ Tecnologías que estoy aprendiendo
+<img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-<div align="center">
+- 🌱 Aprendiendo programación y desarrollo web.
+- 🐧 Explorando Linux y Debian.
+- 💻 Descubriendo el mundo del desarrollo de software.
+- 🔎 Siempre buscando aprender algo nuevo.
+- 🚀 Construyendo mi camino en la informática.
 
-<img src="https://skillicons.dev/icons?i=html,css,php,linux,bash,git,github,vscode" />
-
-</div>
-
-## 🚀 Mi camino en la informática
-
-📚 **Aprender:** adquirir nuevos conocimientos y descubrir tecnologías.
-
-⌨️ **Practicar:** poner en marcha lo aprendido mediante ejercicios y proyectos.
-
-🔧 **Experimentar:** probar cosas nuevas y buscar soluciones a los problemas.
-
-📈 **Mejorar:** avanzar poco a poco y superar nuevos retos.
-
-## 📂 ¿Qué encontrarás en mi GitHub?
-
-- 💡 Proyectos personales.
-- 💻 Prácticas de programación.
-- 🐧 Ejercicios de Linux y administración de sistemas.
-- 🚀 Nuevas ideas y experimentos.
-
-*Este repositorio irá creciendo a medida que yo también crezca como informático.*
+<br clear="right"/>
 
 ---
 
+## 🧰 Tecnologías y herramientas
+
+Estas son algunas de las tecnologías con las que estoy empezando a trabajar:
+
 <div align="center">
 
-### 💡 Mi filosofía
+<img src="https://skillicons.dev/icons?i=html,css,php,linux,bash,git,github,vscode&theme=dark" />
 
-**"Todo experto empezó siendo principiante. Lo importante es no dejar de aprender."**
+</div>
 
-Gracias por visitar mi perfil. ¡Nos vemos entre commits! 👨‍💻
+---
+
+## 📊 Mis estadísticas de GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=es" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
+
+<br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true&locale=es" />
+
+</div>
+
+---
+
+## 📈 Mi actividad
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🎯 Mis objetivos
+
+| Objetivo | Estado |
+|:---|:---:|
+| Aprender HTML y CSS | 🟢 |
+| Dominar Linux | 🟡 |
+| Aprender PHP | 🟡 |
+| Mejorar con Git y GitHub | 🟡 |
+| Crear mis propios proyectos | 🔵 |
+| Aprender nuevos lenguajes | 🔵 |
+
+🟢 Conseguido · 🟡 En proceso · 🔵 Próximamente
+
+---
+
+## 💡 Mi filosofía
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1500&color=00D9FF&center=true&vCenter=true&width=650&lines=Every+expert+was+once+a+beginner.;Keep+learning.+Keep+building.+Keep+growing." />
+
+### «Todo experto empezó siendo principiante».
+
+**Mi objetivo no es saberlo todo, sino aprender algo nuevo cada día.**
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
 
 </div>
